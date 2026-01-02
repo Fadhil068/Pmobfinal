@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Penginapan Yogya</string>
+
+    <!-- Login & Register -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="create_account">Create Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="or_continue_with">Or Continue With</string>
+    <string name="or_signup_with">Or Sign Up With</string>
+    <string name="doesnt_have_account">Doesn\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="signup">Signup</string>
+    <string name="login_text">Login</string>
+
+    <!-- Home & Others -->
+    <string name="search_hint">Cari penginapan di Yogyakarta...</string>
+    <string name="filter">Filter</string>
+    <string name="booking_now">Booking Sekarang</string>
+    <string name="navigate">Navigasi ke Lokasi</string>
+</resources>
